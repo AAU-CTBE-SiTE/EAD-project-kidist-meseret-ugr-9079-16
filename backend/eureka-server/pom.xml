@@ -45,6 +45,15 @@
             <scope>test</scope>
         </dependency>
 
+  <!--This dependency gives Eureka Server the ability to communicate with Config Server -->
+  <!--and retrieve its configuration.-->
+        <!-- make eureka server become config client-->
+        <!--config client ask config server for instruction-->
+        <dependency>
+            <groupId>org.springframework.cloud</groupId>
+            <artifactId>spring-cloud-starter-config</artifactId>
+        </dependency>
+
     </dependencies>
 
     <dependencyManagement>
